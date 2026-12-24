@@ -3,7 +3,8 @@
 ## Playback fork rules
 
 This repo is the flat-file recording playback app. The UpLearn fork branch is `uplearn-media-file`,
-based on upstream tag `v5.5.0` and pushed to the `fork` remote (`DragonL57/bbb-playback`).
+based on upstream tag `v5.5.0`, rebased from upstream and tracking `fork/uplearn-media-file`
+(`DragonL57/bbb-playback`).
 
 - Read the playback rows in `bigbluebutton/docs/uplearn/upstream-patches.md` and the recording contract
   in `bigbluebutton/docs/uplearn/media-file-api.md` before changing the fork.
